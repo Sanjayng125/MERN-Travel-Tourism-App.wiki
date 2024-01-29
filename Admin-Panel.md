@@ -1,0 +1,3 @@
+# Admin Panel
+![All Bookings Admin Page](https://firebasestorage.googleapis.com/v0/b/mern-travel-tourism.appspot.com/o/Project%20Preview%20Images%2FAllBookingsAdminPage.png?alt=media&token=2001df0d-c9e7-4936-8c92-eb1193f7d147)
+![Add Package Admin Page](https://firebasestorage.googleapis.com/v0/b/mern-travel-tourism.appspot.com/o/Project%20Preview%20Images%2FAddPackageAdminPage.png?alt=media&token=f5f36468-afe1-4d09-bb23-f7b3296b365e)
